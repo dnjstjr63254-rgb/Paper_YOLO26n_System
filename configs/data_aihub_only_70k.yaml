@@ -1,0 +1,9 @@
+# AIHub only 학습 데이터셋
+# train: 70,000장 (aihub_val_v2와 완전 비중복)
+# val: aihub_val_v2 10,297장
+
+train: C:/trash/Paper_YOLO26n_System/data/aihub_train_70k/images
+val: C:/trash/Paper_YOLO26n_System/data/aihub_val_v2/images
+
+nc: 7
+names: ['금속캔', '종이', '페트병', '플라스틱', '스티로폼', '비닐', '유리병']
