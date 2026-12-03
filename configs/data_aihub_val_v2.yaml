@@ -1,0 +1,8 @@
+# AIHub 독립 검증셋 (aihub_converted와 완전 비중복)
+# 총 10297장 / 클래스당 ~1471장
+
+train: C:/trash/Paper_YOLO26n_System/data/aihub_val_v2/images
+val: C:/trash/Paper_YOLO26n_System/data/aihub_val_v2/images
+
+nc: 7
+names: ['금속캔', '종이', '페트병', '플라스틱', '스티로폼', '비닐', '유리병']
