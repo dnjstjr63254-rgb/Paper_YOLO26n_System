@@ -18,7 +18,6 @@ runs/
 # 환경 설정
 .vscode/
 .codex/
-.claude/
 .idea/
 .DS_Store
 Thumbs.db
