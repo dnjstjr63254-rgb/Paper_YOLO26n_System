@@ -1,0 +1,24 @@
+# 데이터셋 (AIHub 라이선스상 재배포 금지)
+data/
+
+# Python 캐시
+__pycache__/
+*.pyc
+*.pyo
+
+# Ultralytics / YOLO 캐시 및 임시
+labels.cache
+*.cache
+runs/
+
+# TensorRT 엔진 (환경별 재생성 필요)
+*.engine
+*.onnx
+
+# 환경 설정
+.vscode/
+.codex/
+.claude/
+.idea/
+.DS_Store
+Thumbs.db
