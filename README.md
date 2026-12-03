@@ -166,23 +166,6 @@ python run_val_all.py
 python realtime_camera_test.py
 ```
 
----
-
-## 시스템 설계 (논문 Ⅲ장)
-
-```
-카메라 (USB) → Jetson Orin Nano Super → USB Serial → Arduino Uno R3
-                                                       ├─ 서보 2 (SG90): 가이드 회전 (0°/90°/180°)
-                                                       └─ 서보 1 (SG90): 플랫폼 틸트
-```
-
-- 순차 제어: 서보 2 먼저 (가이드 위치 결정) → 서보 1 나중 (낙하)
-- 전원: Jetson DC 12V/2.5A, 서보 모듈 별도 전원 (전원 격리)
-- 분류통 3개 (0°/90°/180° 대응)
-
-하드웨어 자체는 시스템 설계 제안이며 수치 측정은 재현 범위 밖.
-
----
 
 ## 다른 PC로 옮길 때
 
