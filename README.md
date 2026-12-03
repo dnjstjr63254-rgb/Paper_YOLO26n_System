@@ -1,9 +1,5 @@
 # YOLO26n 기반 엣지 AI 재활용품 자동 분류 시스템
 
-스마트미디어저널 2026년 7월 특별호 게재 논문의 소프트웨어 평가를
-로컬에서 재현하기 위한 자료 묶음.
-
-- 위치: `C:/trash/Paper_YOLO26n_System`
 - 총 용량: 약 47 GB (데이터셋 포함)
 - 환경: Windows 11, Python 3.11, Ultralytics 8.4.42, PyTorch 2.5.1+cu121, NVIDIA RTX 4080 16GB
 
