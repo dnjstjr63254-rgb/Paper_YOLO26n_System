@@ -1,4 +1,4 @@
-# YOLO26n 기반 엣지 AI 재활용품 자동 분류 시스템
+# YOLO26n 기반 엣지 AI 재활용품 자동 분류 시스템 설계를 위한 실험 
 
 - 총 용량: 약 47 GB (데이터셋 포함)
 - 환경: Windows 11, Python 3.11, Ultralytics 8.4.42, PyTorch 2.5.1+cu121, NVIDIA RTX 4080 16GB
